@@ -1,0 +1,20 @@
+     body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            text-align: center;
+            color: #004080;
+        }
+
+
+        .enviar {
+            background-color: green;
+        }
+
+        .limpar {
+            background-color: red; }
+      
+
+    
